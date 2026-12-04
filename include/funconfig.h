@@ -1,0 +1,28 @@
+#ifndef FUNCONFIG_H
+#define FUNCONFIG_H
+
+#ifndef FUNCONF_USE_HSE
+#define FUNCONF_USE_HSE 1
+#endif
+
+#ifndef FUNCONF_USE_HSI
+#define FUNCONF_USE_HSI 0
+#endif
+
+#ifndef FUNCONF_USE_PLL
+#define FUNCONF_USE_PLL 1
+#endif
+
+#ifndef FUNCONF_PLL_MULTIPLIER
+#define FUNCONF_PLL_MULTIPLIER 18
+#endif
+
+#ifndef HSE_VALUE
+#define HSE_VALUE 8000000
+#endif
+
+#ifndef FUNCONF_SYSTEM_CORE_CLOCK
+#define FUNCONF_SYSTEM_CORE_CLOCK 144000000
+#endif
+
+#endif
